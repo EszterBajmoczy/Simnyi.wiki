@@ -9,4 +9,4 @@
 - A felhasználó tud bármelyik CAFF fájlhoz megjegyzést hozzáfűzni.
 - Van adminisztrátor jogosultságú felhasználó, aki tudja a CAFF fájlok adatait módosítani, törölni.
 
-![use-case diagram]()
+![use-case diagram](https://raw.githubusercontent.com/wiki/EszterBajmoczy/Simnyi/use-case.png)
