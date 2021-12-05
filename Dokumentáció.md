@@ -64,6 +64,13 @@ A jogosultságokat minden végpont jól kezelte.
 | api/caff/delete		 | Jól működik |
 | api/comment	                 | Ideális esetben jól működik, hibás adatokra jó hibákat dob |
 
+## Adatbázis
+Az adatbázisunkat MongoDB-vel készítettük. Ezt a döntést a tesztelés és fejlesztés könnyítésének céljából hoztuk, így hatékonyabban tudtunk haladni a feladatunkkal. Mivel ez nem éles projekt, ezért nem foglalkoztunk titoktartással, viszont tudjuk, hogy ez egy éles projekt keretén belül erre külön policy-t kell kialakítani, és nagy figyelmet kell fordítani ennek betartására.
+
+A projekt tartalmaz egy `docker-compose.yml` fájlt a Mongo adatbázis létrehozásához.
+
+Lokális futtatáshoz, amit tesztelés és fejlesztés céljából használtunk, módosítani kell a `backend/src/main/resources/application.properties` fájl `spring.data.mongodb.uri` property-jét, a `localhost`-ot kell átírni `dufart.hu`-ra.
+
 
 # Frontend dokumentáció
 A kliens Angular keretrendszerben készült.
