@@ -96,6 +96,7 @@ A keresőmező segítségével a fájlok között tud név alapján szűrni a fe
 
 ![upload](https://github.com/EszterBajmoczy/Simnyi/blob/main/wiki-images/frontend_upload_file.png)
 
+* **`admin:`** Admin felhasználók számára készült kezelőfelület, ahol admin felhasználókat lehet beregisztrálni, illetve felhasználókat lehet eltávolítani. Az adminok a többi felhasználóhoz hasonlóan felhasználónévvel és jelszóval rendelkeznek, ezeket kell megadni az ő regisztrációjukkor is. Felhasználó eltávolításához a hozzá tartozó felhasználónevet kell ismerni, ezt kell beírni a _Username_ mezőbe, gomb megnyomásakor eltávolítódik a felhasználó az adatbázisból.
 
 # Natív komponens dokumentáció
 A project tartalmaz egy a Ciff és Caff file-okhoz íródott parser-t.
