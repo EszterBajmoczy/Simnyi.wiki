@@ -1,7 +1,9 @@
 # Backend dokumentáció
 A backend látja el a frontendünket információval, kommenteket, caff file-okat, és bmp-ket tud küldeni, hogy ezeket távolról el lehessen érni.
+
 ## A felépítés:
 Egy spring boot szerver, mongodb adattárral. Az adatok elérését authorizált módon teszi lehetővé. Az authorizáció JWT tokenekkel történik. Megkülönböztetünk felhasználót és admint, a jogaikról a specifikációban részletesen beszámolunk. A felhasználó a token-nel azonosítani tudja magát, és eléri a jogosultsági körébe illeszkedő végpontokat.
+
 ### A token felépítése:
 **Header:** 
 * algoritmus és token típus
@@ -66,4 +68,34 @@ A jogosultságokat minden végpont jól kezelte.
 asd
 
 # Natív komponens dokumentáció
-asd
+A project tartalmaz egy a Ciff és Caff file-okhoz íródott parser-t.
+Ez a parser “.bmp” (statikus) előnézetet generál az egyes file-ok böngészésének elősegítése érdekében.
+
+### A felépítés:
+A parser c++ nyelven íródott, így a memórihasználatot, és sebességet jobban tudjuk kontrollálni. Három fő file-ból áll, a “Ciff.h” és “Caff.h” header file-okból, amik leírják a kiterjesztés adatstruktúráját, és a “main.cpp” file-ból, amie zek segítségével létrehozza a bmp file-t.
+
+(Az adatokat megfelelő méretű unsigned integer formátumban tároljuk, így gyakorlatilag bit-ről bit-re menthetőek fölösleges memóriafoglalás nélkül.)
+
+A header file-ok struktúrája megegyezik az alábbi helyen leírt file-ok felépítésével:
+* Caff: [https://www.crysys.hu/downloads/vihima06/2020/CAFF.txt](https://www.crysys.hu/downloads/vihima06/2020/CAFF.txt)
+* Ciff: [https://www.crysys.hu/downloads/vihima06/2020/CIFF.txt](https://www.crysys.hu/downloads/vihima06/2020/CIFF.txt)
+
+### A feldolgozás menete:
+A “main.cpp” két argumentumot kap, a Caff file elérési útvonalát, valamint a mentendő file leendő elérési útvonalát. (ilyen sorrendben). Ezeket ellenőrzi, és amennyiben léteznek, elkezdi a feldolgozást. Létrehoz egy üres Caff változót, amit elkezd feltölteni.
+
+A header-t a credit-eket és az animációt külön függvény olvassa, minden adatot rendszerez, majd megalkot egy bitmap-et, amit a fent említett helyre ment.
+
+## Tesztelés
+
+### Memória használat:
+A memória használatot Valgrind-dal teszteltük.
+
+A kimenetből látszik, hogy nincs a rendszerben memória szivárgás.
+
+INSERT KÉP
+ 
+### G++
+A tesztelés közben a Valgrind nem akart elindulni, így g++-szal is lebuildeltük a projektet, ami szerencsés véletlen, hisz potenciális problémaforrásként megmutatta, hogy int-eket hasonlítunk össze a más értékhatárokkal rendelkező uint64_t-kkel. Ezt javítottuk.
+
+INSERT KÉP
+ 
