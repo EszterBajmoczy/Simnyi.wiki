@@ -65,7 +65,32 @@ A jogosultságokat minden végpont jól kezelte.
 
 
 # Frontend dokumentáció
-asd
+A kliens Angular keretrendszerben készült.
+
+<< Kapcsolat backend és frontend között >>
+
+## Komponensek
+* **`app:`** Ez az alkalmazás alapkomponense. Itt található a navigációs sávként használt toolbar, ami a különböző oldalakra irányító gombokat jeleníti meg, illetve egy kijelentkezésre szolgáló Logout gombot is.
+<< INSERT KÉP >>
+* **`main:`** Nem bejelentkezett felhasználókat átirányítja a bejelentkező oldalra (auth komponens). Bejelentkezett felhasználók itt tekinthetik meg a feltöltött CAFF fájlokat, és egy gomb segítségével feltölthetnek új fájlokat is. A lista egy elemére átkerülünk a kiválasztott CAFF fájl részleteit megjelenítő oldalra (caff komponens).
+
+<< INSERT KÉP >>
+
+* **`auth:`** A felhasználó ezen az oldalon tud regisztrálni, illetve bejelentkezni. Egy felhasználó egy felhasználónévvel és jelszóval rendelkezik. A jelszó mező típusát password-re állítottuk, így a begépelt szöveg nem jelenik meg a képernyőn.
+
+<< INSERT KÉP >>
+
+* **`profile:`** Ezen az oldalon lehetősége van a felhasználónak, hogy az aktuális jelszavát módosítsa.
+
+<< INSERT KÉP >>
+
+* **`caff:`** Egy adott CAFF file részleteit megjelenítő oldal. A parser segítségével megjelenítjük a CAFF file-t bmp formátumban, ezen kívül megtekinthető a fájl neve és a fájlhoz fűzött kommentek is. A fájl nevét admin felhasználó tudja szerkeszteni, a fájlhoz pedig bármilyen felhasználó tud kommenteket fűzni. A CAFF fájl egy gomb segítségével letölthető.
+
+<< INSERT KÉP >>
+
+* **`upload:`** TBA
+
+<< INSERT KÉP >>
 
 # Natív komponens dokumentáció
 A project tartalmaz egy a Ciff és Caff file-okhoz íródott parser-t.
@@ -84,6 +109,8 @@ A header file-ok struktúrája megegyezik az alábbi helyen leírt file-ok felé
 A “main.cpp” két argumentumot kap, a Caff file elérési útvonalát, valamint a mentendő file leendő elérési útvonalát. (ilyen sorrendben). Ezeket ellenőrzi, és amennyiben léteznek, elkezdi a feldolgozást. Létrehoz egy üres Caff változót, amit elkezd feltölteni.
 
 A header-t a credit-eket és az animációt külön függvény olvassa, minden adatot rendszerez, majd megalkot egy bitmap-et, amit a fent említett helyre ment.
+
+Ha a futtatás valamilyen hibába ütközik, újra kell fordítani a parsert, mert az általunk fordított és feltöltött verzió lehetséges, hogy nem ugyanolyan rendszerre készült.
 
 ## Tesztelés
 
