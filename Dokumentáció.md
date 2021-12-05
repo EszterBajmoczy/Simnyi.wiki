@@ -75,7 +75,7 @@ Lokális futtatáshoz, amit tesztelés és fejlesztés céljából használtunk,
 # Frontend dokumentáció
 A kliens Angular keretrendszerben készült.
 
-<< Kapcsolat backend és frontend között >>
+A frontend-backend közötti kommunikáció saját REST API segítségével valósul meg, ezekhez mind backend, mind frontend oldalon azonos service-ek tartoznak. Frontendnél ezeket a service-eket hívják meg a különböző komponensek a HTTP GET/POST/PUT/DELETE hívásokat.  
 
 ## Komponensek
 * **`app:`** Ez az alkalmazás alapkomponense. Itt található a navigációs sávként használt toolbar, ami a különböző oldalakra irányító gombokat jeleníti meg, illetve egy kijelentkezésre szolgáló Logout gombot is.
