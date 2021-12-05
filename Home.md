@@ -1,4 +1,4 @@
-Ez a **Simnyi** csapat `Számítógép biztonság` tárgyhoz készített házi feladatához tartozó Wiki. 
+Ez a **Simnyi** csapat `Számítógép biztonság` tárgyhoz készített házi feladatához tartozó Wiki oldala. 
 
 # A feladat leírása
 
