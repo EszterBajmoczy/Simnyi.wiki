@@ -10,6 +10,7 @@ Egy spring boot szerver, mongodb adattárral. Az adatok elérését authorizált
 
 **Payload:**
 * jogosultságok (vagy admin, vagy user)
+* user id, username
 * kiállító
 * létrehozási dátum
 * lejárati dátum
