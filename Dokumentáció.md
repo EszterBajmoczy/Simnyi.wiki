@@ -71,10 +71,16 @@ A kliens Angular keretrendszerben készült.
 
 ## Komponensek
 * **`app:`** Ez az alkalmazás alapkomponense. Itt található a navigációs sávként használt toolbar, ami a különböző oldalakra irányító gombokat jeleníti meg, illetve egy kijelentkezésre szolgáló Logout gombot is.
-<< INSERT KÉP >>
-* **`main:`** Nem bejelentkezett felhasználókat átirányítja a bejelentkező oldalra (auth komponens). Bejelentkezett felhasználók itt tekinthetik meg a feltöltött CAFF fájlokat, és egy gomb segítségével feltölthetnek új fájlokat is. A lista egy elemére átkerülünk a kiválasztott CAFF fájl részleteit megjelenítő oldalra (caff komponens).
 
 << INSERT KÉP >>
+
+* **`main:`** Nem bejelentkezett felhasználókat átirányítja a bejelentkező oldalra (auth komponens). Bejelentkezett felhasználók itt tekinthetik meg a feltöltött CAFF fájlokat, és egy gomb segítségével feltölthetnek új fájlokat is. A lista egy elemére átkerülünk a kiválasztott CAFF fájl részleteit megjelenítő oldalra (caff komponens).
+
+![main-component](https://github.com/EszterBajmoczy/Simnyi/blob/main/wiki-images/frontend_home.png)
+
+A keresőmező segítségével a fájlok között tud név alapján szűrni a felhasználó.
+
+![main-component-search-example](https://github.com/EszterBajmoczy/Simnyi/blob/main/wiki-images/frontend_home_search.png)
 
 * **`auth:`** A felhasználó ezen az oldalon tud regisztrálni, illetve bejelentkezni. Egy felhasználó egy felhasználónévvel és jelszóval rendelkezik. A jelszó mező típusát password-re állítottuk, így a begépelt szöveg nem jelenik meg a képernyőn.
 
@@ -82,15 +88,16 @@ A kliens Angular keretrendszerben készült.
 
 * **`profile:`** Ezen az oldalon lehetősége van a felhasználónak, hogy az aktuális jelszavát módosítsa.
 
-<< INSERT KÉP >>
+![profile-settings](https://github.com/EszterBajmoczy/Simnyi/blob/main/wiki-images/frontend_profile_settings.png)
 
 * **`caff:`** Egy adott CAFF file részleteit megjelenítő oldal. A parser segítségével megjelenítjük a CAFF file-t bmp formátumban, ezen kívül megtekinthető a fájl neve és a fájlhoz fűzött kommentek is. A fájl nevét admin felhasználó tudja szerkeszteni, a fájlhoz pedig bármilyen felhasználó tud kommenteket fűzni. A CAFF fájl egy gomb segítségével letölthető.
 
-<< INSERT KÉP >>
+![caff-admin](https://github.com/EszterBajmoczy/Simnyi/blob/main/wiki-images/frontend_admin_getBmpById.png)
 
 * **`upload:`** TBA
 
-<< INSERT KÉP >>
+![upload](https://github.com/EszterBajmoczy/Simnyi/blob/main/wiki-images/frontend_upload_file.png)
+
 
 # Natív komponens dokumentáció
 A project tartalmaz egy a Ciff és Caff file-okhoz íródott parser-t.
