@@ -92,10 +92,10 @@ A memória használatot Valgrind-dal teszteltük.
 
 A kimenetből látszik, hogy nincs a rendszerben memória szivárgás.
 
-INSERT KÉP
+![memory-usage](https://github.com/EszterBajmoczy/Simnyi/blob/main/wiki-images/backend_teszteles_kep1.png)
  
 ### G++
 A tesztelés közben a Valgrind nem akart elindulni, így g++-szal is lebuildeltük a projektet, ami szerencsés véletlen, hisz potenciális problémaforrásként megmutatta, hogy int-eket hasonlítunk össze a más értékhatárokkal rendelkező uint64_t-kkel. Ezt javítottuk.
 
-INSERT KÉP
+![gpp](https://github.com/EszterBajmoczy/Simnyi/blob/main/wiki-images/backend_teszteles_kep2.png)
  
